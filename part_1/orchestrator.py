@@ -45,7 +45,7 @@ def main():
 
     OUT.mkdir(exist_ok=True)
 
-    # 1.2 sanity check: NumPy tiny example
+    # 1.2 sanity check: NumPy tiny example 
     run("python attn_numpy_demo.py")
 
     # 1.3/1.4 unit tests
